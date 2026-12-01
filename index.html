@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Jaswanth Tippagalla (J4swanth), independent bug bounty hunter and application security researcher.">
+<title>Jaswanth Tippagalla | Security Researcher</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#142238;--line:#263751;--text:#edf4ff;--muted:#a9bad1;--cyan:#66e3dc;--blue:#78aaff;--green:#8de1b1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#142844 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1100px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080d18eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{font-weight:850;letter-spacing:.08em;color:var(--text)}nav .links{display:flex;gap:20px;flex-wrap:wrap;font-size:.92rem}nav .links a{color:var(--muted)}
+.hero{padding:82px 0 62px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.eyebrow{color:var(--cyan);font-weight:750;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.04;letter-spacing:-.055em;margin:14px 0}h1 span{color:var(--cyan)}
+.lead{color:var(--muted);font-size:1.12rem;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;padding:11px 17px;border-radius:12px;border:1px solid var(--line);font-weight:700}.btn.primary{background:var(--cyan);color:#06131b;border-color:var(--cyan)}.btn.secondary{color:var(--text);background:#101a2b}
+.avatar{width:min(260px,70vw);aspect-ratio:1;border-radius:32px;border:1px solid #3a5978;background:linear-gradient(145deg,#173c56,#10172c 65%);display:grid;place-items:center;margin:auto;box-shadow:0 25px 80px #0008;position:relative;overflow:hidden}
+.avatar:before,.avatar:after{content:"";position:absolute;border:1px solid #66e3dc55;border-radius:50%;width:230px;height:230px}.avatar:after{width:300px;height:300px}
+.avatar strong{font-size:5rem;letter-spacing:-.1em;color:var(--cyan);z-index:1}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:8px 0 54px}.stat,.card{background:linear-gradient(145deg,var(--panel),#0d1625);border:1px solid var(--line);border-radius:18px;padding:20px}
+.stat b{font-size:2rem;display:block;line-height:1.2}.stat span{color:var(--muted);font-size:.9rem}
+section{padding:32px 0 46px;scroll-margin-top:80px}.section-head{margin-bottom:22px}.section-head h2{font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 5px;letter-spacing:-.035em}.section-head p,.muted{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card h3{margin:0 0 8px}.pill{display:inline-block;padding:5px 10px;margin:4px 5px 4px 0;border:1px solid #31516a;border-radius:999px;background:#11243a;color:#d8f6f1;font-size:.86rem}
+.feature{border-color:#35616b;background:linear-gradient(135deg,#112a39,#101a2b)}.meta{color:var(--muted);font-size:.9rem}.card ul{padding-left:20px;color:var(--muted)}
+.certs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.cert a{display:inline-block;margin-top:12px;font-weight:750}
+footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);margin-top:25px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:55px}.avatar{grid-row:1;width:170px}.stats{grid-template-columns:1fr}.grid,.certs{grid-template-columns:1fr}nav{align-items:flex-start;flex-direction:column}nav .links{gap:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#">JASWANTH<span style="color:var(--cyan)">.</span></a><div class="links"><a href="#about">About</a><a href="#research">Research</a><a href="#recognition">Recognition</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></div></header>
+<main class="wrap">
+<section class="hero" id="top">
+  <div>
+    <div class="eyebrow">Independent Security Researcher · J4swanth</div>
+    <h1>Finding weaknesses.<br><span>Strengthening security.</span></h1>
+    <p class="lead">I'm Jaswanth Tippagalla, a bug bounty hunter focused on web application and product security. I responsibly disclose security findings and help teams improve the security of their platforms.</p>
+    <div class="actions">
+      <a class="btn primary" href="#research">Explore my research</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/tippagalla-jaswanth-36a956321" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+    </div>
+  </div>
+  <div class="avatar" role="img" aria-label="Stylised J4 monogram avatar"><strong>J4</strong></div>
+</section>
+<div class="stats">
+  <div class="stat"><b>28</b><span>Organisations / programmes listed for recognition</span></div>
+  <div class="stat"><b>$1,000+</b><span>Bug bounty rewards reported</span></div>
+  <div class="stat"><b>1</b><span>Featured published security advisory</span></div>
+</div>
+<section id="about">
+  <div class="section-head"><h2>About me</h2><p>Security research grounded in practical testing and responsible disclosure.</p></div>
+  <div class="card"><p>I'm an independent bug bounty hunter and application security researcher interested in identifying security weaknesses in web applications and APIs. My work includes vulnerability discovery, validation, clear technical reporting and coordinated disclosure.</p><p class="muted">I'm currently seeking opportunities in Application Security, Vulnerability Assessment & Penetration Testing (VAPT), and Security Research.</p></div>
+</section>
+<section id="research">
+  <div class="section-head"><h2>Featured security research</h2><p>A public advisory credited to my researcher handle.</p></div>
+  <div class="card feature">
+    <div class="eyebrow">GitHub Security Advisory · Apostrophe CMS</div>
+    <h3>CVE-2026-112952</h3>
+    <p>Security advisory: <strong>GHSA-f66c-mpj2-3r8h</strong></p>
+    <p class="muted">The advisory describes an information-disclosure issue involving the ability of an authenticated user to enumerate slugs associated with private, draft and archived content. Refer to the original advisory for affected versions, severity, impact and remediation details.</p>
+    <p><strong>Researcher credit:</strong> J4swanth</p>
+    <a class="btn primary" href="https://github.com/apostrophecms/apostrophe/security/advisories/GHSA-f66c-mpj2-3r8h" target="_blank" rel="noopener">Read the official advisory ↗</a>
+  </div>
+</section>
+<section id="recognition">
+  <div class="section-head"><h2>Hall of Fame & recognition</h2><p>Organisations and programmes supplied for this portfolio. Listing does not imply employment or endorsement.</p></div>
+  <div class="card">
+    <span class="pill">RedXTeam</span><span class="pill">Xalgorix</span><span class="pill">XploitArena</span><span class="pill">Bukuwarung</span><span class="pill">VoucherCart</span><span class="pill">CERT-In</span><span class="pill">NASA</span><span class="pill">WHO</span><span class="pill">Accenture</span><span class="pill">Freecharge</span><span class="pill">Fanpino</span><span class="pill">TheDploy</span><span class="pill">BoltMearth</span><span class="pill">SaveMySalary</span><span class="pill">Superchat</span><span class="pill">LG</span><span class="pill">OWASP</span><span class="pill">Connecteam</span><span class="pill">LeakSnitch</span><span class="pill">Petpooja</span><span class="pill">Monash University</span><span class="pill">OSL</span><span class="pill">IISc</span><span class="pill">ISOMATE</span><span class="pill">Resistaa</span><span class="pill">Tolvyn</span><span class="pill">4LeggedIt</span><span class="pill">PCI Assessments</span>
+  </div>
+</section>
+<section id="certificates">
+  <div class="section-head"><h2>Appreciation letters</h2><p>Documents provided by Jaswanth.</p></div>
+  <div class="certs">
+    <div class="card cert"><div class="eyebrow">21 October 2026</div><h3>Quicko · Certificate of Appreciation</h3><p class="muted">Awarded to T. Jaswanth for working alongside Quicko's Security Disclosure Procedure.</p><a href="assets/quicko-appreciation-certificate.pdf" target="_blank">View certificate ↗</a></div>
+    <div class="card cert"><div class="eyebrow">9 October 2026 · signed 12 October 2026</div><h3>Superchat · Letter of Appreciation</h3><p class="muted">SuperX GmbH acknowledged a valid vulnerability reported in June 2026 and confirmed the issue had been resolved. Signed by Henrik Engelbrink, CTO.</p><a href="assets/superchat-letter-of-appreciation.pdf" target="_blank">View signed letter ↗</a></div>
+  </div>
+</section>
+<section id="skills">
+  <div class="section-head"><h2>Technical focus</h2><p>Areas and tools to highlight based on my security research practice.</p></div>
+  <div class="card">
+    <span class="pill">Web Application Security</span><span class="pill">API Security Testing</span><span class="pill">Authentication & Access Control</span><span class="pill">OWASP Top 10</span><span class="pill">Burp Suite</span><span class="pill">Linux</span><span class="pill">Vulnerability Assessment</span><span class="pill">Responsible Disclosure</span>
+    <p class="muted" style="margin-top:12px">Add only the tools and skills you can confidently discuss in an interview.</p>
+  </div>
+</section>
+<section id="contact">
+  <div class="section-head"><h2>Let's connect</h2><p>Open to entry-level and junior cybersecurity opportunities.</p></div>
+  <div class="grid">
+    <div class="card"><h3>Email</h3><a href="mailto:jaswanthraj080100@gmail.com">jaswanthraj080100@gmail.com</a></div>
+    <div class="card"><h3>Profiles</h3><p><a href="https://www.linkedin.com/in/tippagalla-jaswanth-36a956321" target="_blank" rel="noopener">LinkedIn ↗</a> · <a href="https://github.com/J4swanth" target="_blank" rel="noopener">GitHub ↗</a></p></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© <span id="year">2026</span> Jaswanth Tippagalla · J4swanth. Built for professional security research presentation.</div></footer>
+</body></html>
